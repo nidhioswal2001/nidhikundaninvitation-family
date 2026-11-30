@@ -11,12 +11,13 @@ const firstPhoto = "/images/first-photo.jpg";
 const logoUrl = "/images/logo.jpg";
 const artworkUrl = "/images/hero-artwork.jpg";
 const SONG_URL = "/audio/jashn-e-bahaaraa-flute.mp3";
-const showRituals = window.location.pathname.replace(/\/+$/, "") === "/rituals";
+const urlParams = typeof window !== "undefined" ? new URLSearchParams(window.location.search) : null;
+const showRituals = urlParams?.get("rituals") !== "false";
 
 const rituals = [
   { date: "28 JAN", title: "Ring Ceremony", note: "6:30 PM · Trishul Kala Bhavan, Davangere", icon: "sparkle" },
   { date: "29 JAN", title: "Phool", note: "9:00 AM · At home", icon: "heart" },
-  { date: "29 JAN", title: "Paath", note: "4:00 PM · At home", icon: "heart" },
+  { date: "29 JAN", title: "Paath", note: "3:30 PM · At home", icon: "heart" },
   { date: "29 JAN", title: "Geet", note: "5:00 PM · Daivik Banquet Hall", icon: "sparkle" },
 ];
 
@@ -189,6 +190,7 @@ const Home = () => {
         </a>
         <div className="nav-links">
           <a href="#story" data-testid="nav-story-link">Our story</a>
+          {showRituals && <a href="#rituals" data-testid="nav-rituals-link">Rituals</a>}
           <a href="#details" data-testid="nav-details-link">The weekend</a>
         </div>
         <button className="music-button" onClick={toggleMusic} data-testid="music-toggle">
