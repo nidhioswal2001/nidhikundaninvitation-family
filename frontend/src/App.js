@@ -23,7 +23,8 @@ const rituals = [
 
 const familyGroups = [
   { title: "Heartfelt welcome by", names: ["RameshKumar Javanmal", "VinodKumar Javanmal"] },
-  { title: "Cordially invited by", names: ["Usha RameshKumar", "Vanita VinodKumar", "Meena LalitKumarji", "Nalini Sanjayji", "Harsha Rajkumarji", "Sheetal Harshadji", "Snehal Rohitji", "Sayyam Monika", "Dia"] },
+  { title: "Cordially invited by", names: ["Usha RameshKumar", "Vanita VinodKumar", "Meena LalitKumarji", "Nalini Sanjayji", "Harsha Rajkumarji"] },
+  { title: "Cheerfully invited by", names: ["Sheetal Harshadji", "Snehal Rohitji", "Sayyam Monika", "Dia"] },
   { title: "Welcome by", names: ["Mohanlal", "Narendrakumar", "Kishorekumar", "Kumarpal", "Mahipal", "Jeetendra", "Hemanth", "Jeetandra", "Rajiv", "Preetam", "Deepak", "Darshan", "Ketan", "Prish", "Parv", "Viraj", "and Entire Nimbajiya Family"] },
   { title: "Special invitation from", names: ["Ruvee"] },
   { title: "Nanihaal", names: ["Sanghvi Sha. Onkarmal Bhagwanji Rathod, Gokak"] },
@@ -47,7 +48,7 @@ const storyMilestones = [
 
 const blessings = [
   { side: "Nidhi's grandparents", names: ["Late Javanmal Galbaji", "Late Jhumarbai Javanmal Galbaji"] },
-  { side: "Kundan's grandparents", names: ["Late Khumchand Perajmal", "Late Laxmi bai khumchandji"] },
+  { side: "Kundan's grandparents", names: ["Late Khumchand Perajmal", "Late Laxmi bai Khumchandji"] },
 ];
 
 const proposalPhoto = "/images/proposal-era.jpg";
