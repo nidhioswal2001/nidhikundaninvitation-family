@@ -35,7 +35,7 @@ const schedule = [
   { date: "01 FEB", title: "Sundowner Sangeet", note: "5:30 PM onwards · An evening of music and dance", icon: "sparkle" },
   { date: "02 FEB", title: "Carnival & Brunch Party", note: "10:00 AM onwards · Games, laughter and long tables", icon: "heart" },
   { date: "02 FEB", title: "Kundan ki Baraat", note: "3:00 PM · The groom arrives in style", icon: "sparkle" },
-  { date: "02 FEB", title: "Varmala & Vows", note: "4:30 PM · Garlands exchanged, promises made", icon: "heart" },
+  { date: "02 FEB", title: "Varmala & Vows", note: "4:30 PM · Garlands exchange, promises made", icon: "heart" },
   { date: "02 FEB", title: "Wedding · The Sacred Promise", note: "5:30 PM · Two souls, one blessing", icon: "heart" },
 ];
 
