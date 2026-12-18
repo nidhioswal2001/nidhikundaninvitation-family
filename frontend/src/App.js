@@ -22,9 +22,8 @@ const rituals = [
 ];
 
 const familyGroups = [
-  { title: "Heartfelt welcome by", names: ["RameshKumar Javanmal", "VinodKumar Javanmal"] },
-  { title: "Cordially invited by", names: ["Usha RameshKumar", "Vanita VinodKumar", "Meena LalitKumarji", "Nalini Sanjayji", "Harsha Rajkumarji"] },
-  { title: "Cheerfully invited by", names: ["Sheetal Harshadji", "Snehal Rohitji", "Sayyam Monika", "Dia"] },
+  { title: "Heartfelt welcome by", names: ["RameshKumar Javanmal", "VinodKumar Javanmal", "Sayyam RameshKumar", "Dia VinodKumar"] },
+  { title: "Cordially invited by", names: ["Usha RameshKumar", "Vanita VinodKumar", "Meena LalitKumarji", "Nalini Sanjayji", "Harsha Rajkumarji", "Sheetal Harshadji", "Snehal Rohitji", "Monika Sayyam"] },
   { title: "Welcome by", names: ["Mohanlal", "Narendrakumar", "Kishorekumar", "Kumarpal", "Mahipal", "Jeetendra", "Hemanth", "Jeetandra", "Rajiv", "Preetam", "Deepak", "Darshan", "Ketan", "Prish", "Parv", "Viraj", "and Entire Nimbajiya Family"] },
   { title: "Special invitation from", names: ["Ruvee"] },
   { title: "Nanihaal", names: ["Sanghvi Sha. Onkarmal Bhagwanji Rathod, Gokak"] },
